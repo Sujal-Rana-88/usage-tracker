@@ -1,0 +1,8 @@
+Cargo.lock
+target
+src-tauri/usage_tracker.db
+src-tauri/target
+src-tauri/gen/schemas
+frontend/node_modules
+frontend/package-lock.json
+usage_tracker.db

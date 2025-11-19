@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Usage Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+    <div class="container">
+        <h1>My Usage Tracker 🚀</h1>
+
+        <div class="actions">
+            <button id="today-button">Show Today</button>
+            <button id="week-button">Show Last 7 Days</button>
+            <button id="fake-data-button" class="secondary">Generate Fake Data</button>
+        </div>
+
+        <div class="date-range-section">
+            <h2>Custom Range</h2>
+            <div class="date-inputs">
+                <label for="from-date">From:</label>
+                <input type="datetime-local" id="from-date">
+                <label for="to-date">To:</label>
+                <input type="datetime-local" id="to-date">
+                <button id="range-button">Show Range</button>
+            </div>
+        </div>
+
+        <div class="results-section">
+            <h2>Usage Statistics</h2>
+            <p id="message" class="message"></p>
+            <div id="stats-list" class="stats-list">
+                <p>No data to display. Click a button above!</p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
